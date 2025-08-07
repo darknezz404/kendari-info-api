@@ -14,7 +14,8 @@ api = FastAPI(
     description=os.getenv('DESC_API'),
     version='1.0.0',
     docs_url=None,
-    redoc_url='/help'
+    redoc_url='/help',
+    openapi_url='/openapi.jspn'
 )
 
 api.include_router(terkini, tags=["News"])
